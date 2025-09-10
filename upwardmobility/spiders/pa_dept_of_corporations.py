@@ -8,11 +8,7 @@ class PaDeptOfCorporationsSpider(scrapy.Spider):
     allowed_domains = ['file.dos.pa.gov']
     start_urls = ['https://file.dos.pa.gov/search/business']
     headers = {
-        'Accept': '*/*',
         'content-type': 'application/json',
-        'Origin': 'https://file.dos.pa.gov',
-        'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36',
-        'authorization': 'undefined',
     }
     json_data = {
         'SEARCH_FILTER_TYPE_ID': '1',
